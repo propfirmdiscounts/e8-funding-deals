@@ -51,7 +51,7 @@ Total deals tracked: **19**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-18 | E8 Markets: Classic v2 Launch: 10% Off (code CHUN) | 10% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/) |
-| 2026-10-30 | E8 Markets: Up to 50% Off Winter ARC Account Entry Fees (code CHUN) | 50% off | 2026-11-25 | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-up-to-50-off/) |
+| 2026-10-30 | E8 Markets: Up to 50% Off Winter ARC Account Entry Fees (code CHUN) | 50% off | 2026-11-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-up-to-50-off/) |
 | 2026-10-17 | E8 Markets: Half Price on Retiring Classic and Arc Evaluations (code CHUN) | 50% off | 2026-10-20 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-50-off-signature-classic/) |
 | 2026-10-05 | E8 Markets: Up To 50% Discount Plus First Payout Bonus Challenge Entitlement (code CHUN) | 50% off | 2026-10-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-50-off/) |
 | 2026-08-27 | E8 Markets: Up to 50% Off Challenge Fees and Perpetual Models (code CHUN) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-up-to-50-percent-off-evaluations/) |
