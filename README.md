@@ -52,7 +52,7 @@ Total deals tracked: **21**
 |---|---|---|---|---|---|
 | 2026-12-03 | E8 Markets: Black Friday Sale Extended With Up To 53% Off (code CHUN) | 53% off | 2026-12-10 | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/) |
 | 2026-11-26 | E8 Markets: Black Friday Sale: 50% Off Perpetual Futures (code CHUN) | 50% off | 2026-12-02 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) |
-| 2026-11-18 | E8 Markets: Classic v2 Launch: 10% Off (code CHUN) | 10% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/) |
+| 2026-11-18 | E8 Markets: Classic v2 Launch: 10% Off (code CHUN) | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/) |
 | 2026-10-30 | E8 Markets: Up to 50% Off Winter ARC Account Entry Fees (code CHUN) | 50% off | 2026-11-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-up-to-50-off/) |
 | 2026-10-17 | E8 Markets: Half Price on Retiring Classic and Arc Evaluations (code CHUN) | 50% off | 2026-10-20 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-50-off-signature-classic/) |
 | 2026-10-05 | E8 Markets: Up To 50% Discount Plus First Payout Bonus Challenge Entitlement (code CHUN) | 50% off | 2026-10-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-winter-arc-promo-50-off/) |
