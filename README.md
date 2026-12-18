@@ -2,7 +2,7 @@
 
 As of December 2026, the verified E8 Markets discount code is CHUN — 53% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday Sale Extended With Up To 53% Off (code CHUN)".
 
-> E8 Markets is the training ground where serious traders sharpen their edge, prove discipline, and cash results. We run live‑fidelity market feeds across FX, Futures, and Crypto inside a pro cockpit that measures what matters—your process. When your data shows repeatable skill, you withdraw on fast rails. No noise. No drama. Just proof → payout.
+> This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
 >
 > — E8 Markets, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/e8markets.com)
 
