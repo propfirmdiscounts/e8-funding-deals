@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 13920,
+    "title": "Up to 53% Off Christmas Prices (code CHUN)",
+    "offer_type": "coupon",
+    "discount_value": "53%",
+    "scope": [
+      "Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts"
+    ],
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-31",
+    "event": "Christmas",
+    "last_verified": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/e8-funding/e8-markets-christmas-prices-up-to-53-off/",
+    "prop_firm": "E8 Markets",
+    "prop_firm_slug": "e8-funding",
+    "standing_code": "CHUN",
+    "standing_discount": "53%",
+    "activation_link": "https://propfirmdiscount.com/go/e8funding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/e8-funding/",
+    "code": "CHUN",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13596,
     "title": "Black Friday Sale Extended With Up To 53% Off (code CHUN)",
     "offer_type": "coupon",

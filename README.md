@@ -1,6 +1,6 @@
 # E8 Markets Discount Code, Deals History & Dataset
 
-As of December 2026, the verified E8 Markets discount code is CHUN — 53% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday Sale Extended With Up To 53% Off (code CHUN)".
+As of December 2026, the verified E8 Markets discount code is CHUN — 53% OFF, which can be applied on the checkout page anytime. The newest is "Up to 53% Off Christmas Prices (code CHUN)".
 
 > This E8 Markets profile brings together company information and contact details, trader reviews, and official regular challenge fees across Forex/CFD, perpetuals and futures. E8 One, Pro and Classic evaluations sit alongside Signature and Zero futures routes, with per-plan profit target, drawdown, consistency, profit split and payout rules beside each account size, so traders can compare entry fee against the rules that govern the account. Current deals and discount codes are listed on the separate E8 Markets deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified E8 Markets discount code is CHUN — 53% OFF, 
 - Code: CHUN
 - Discount: 53% off (what the code takes off the firm's newest deal; it applies to every E8 Markets deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-03
+- Last deal published: 2026-12-19
 - Trustpilot: [3.9/5 (3309 reviews)](https://www.trustpilot.com/review/e8markets.com)
 - GitHub repository: [E8 Markets Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/e8-funding-deals)
 - Activate: [Activate E8 Markets Discount Code](https://propfirmdiscount.com/go/e8funding)
@@ -17,14 +17,15 @@ As of December 2026, the verified E8 Markets discount code is CHUN — 53% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [E8 Markets API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest E8 Markets deal: Black Friday Sale Extended With Up To 53% Off (code CHUN)
+## Latest E8 Markets deal: Up to 53% Off Christmas Prices (code CHUN)
 
-- Published: 2026-12-03
-- Offer ends: 2026-12-10 (ended)
+- Published: 2026-12-19
+- Offer ends: 2026-12-31
 - Offer: 53% off
-- Scope: E8 Challenges, E8 Classic, Evaluation Accounts
+- Event: Christmas
+- Scope: Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts
 - Code: CHUN
-- Deal page: [E8 Markets Deal Page](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/)
+- Deal page: [E8 Markets Deal Page](https://propfirmdiscount.com/deals/e8-funding/e8-markets-christmas-prices-up-to-53-off/)
 
 ## E8 Markets Discount Code & Deals History FAQ
 
@@ -38,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current E8 Markets deal?**
 
-**Black Friday Sale Extended With Up To 53% Off (code CHUN)** — published 2026-12-03. Offer ends: 2026-12-10 (ended). The offer is 53% off.
+**Up to 53% Off Christmas Prices (code CHUN)** — published 2026-12-19. Offer ends: 2026-12-31. The offer is 53% off.
 
 ---
 
 ## E8 Markets Deals History
 
-Total deals tracked: **21**
+Total deals tracked: **22**
 
-### 2026 (17 deals)
+### 2026 (18 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-19 | E8 Markets: Up to 53% Off Christmas Prices (code CHUN) | 53% off | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-christmas-prices-up-to-53-off/) |
 | 2026-12-03 | E8 Markets: Black Friday Sale Extended With Up To 53% Off (code CHUN) | 53% off | 2026-12-10 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-sale-extended-challenges/) |
 | 2026-11-26 | E8 Markets: Black Friday Sale: 50% Off Perpetual Futures (code CHUN) | 50% off | 2026-12-02 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) |
 | 2026-11-18 | E8 Markets: Classic v2 Launch: 10% Off (code CHUN) | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-classic-v2-launch-10-off/) |
