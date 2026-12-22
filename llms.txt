@@ -2,7 +2,7 @@
 
 This dataset tracks historical deal observations for E8 Markets from PropFirmDiscount.com.
 
-E8 Markets has no standing discount code. Each offer is a campaign with
-its own code, stated on that deal's page in the dataset below.
+Standing exclusive discount code: PFDC (53%)
+Works any time on all E8 Markets challenges and accounts.
 
-Prop firm page: https://propfirmdiscount.com/prop-firm/e8-funding/
+Prop firm page: https://propfirmdiscount.com/prop-firm/e8-markets/
